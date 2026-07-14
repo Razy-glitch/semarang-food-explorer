@@ -135,32 +135,35 @@ writable/
 
 ### Homepage
 
-*(Insert Screenshot)*
+![Homepage](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/Homepage.png)
 
 ### Detail Place
 
-*(Insert Screenshot)*
+![Detail Place](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/Detail%20Place.png)
 
 ### Add Place
 
-*(Insert Screenshot)*
+![Add Place](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/Add%20Place.png)
 
 ### Pending Places
 
-*(Insert Screenshot)*
+![Pending Places](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/Pending%20Places.png)
 
 ### Dashboard Admin
 
-*(Insert Screenshot)*
+![Dashboard](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/Dashboard.png)
 
 ### About
 
-*(Insert Screenshot)*
+![About](https://github.com/Razy-glitch/semarang-food-explorer/blob/main/About.png)
 
 ---
 
 ## Author
 
 Final Project - Semarang Food Explorer
+Putri Nabilah A      (A11.2024.15904)
+Queenly Vania Metanoia Napitupulu (A11.2024.15903)
 
+Program Studi Teknik Informatika
 Universitas Dian Nuswantoro
